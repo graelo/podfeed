@@ -8,6 +8,11 @@ and this project adheres to
 
 ## [Unreleased]
 
+### Changed
+
+- Replace yanked crate versions of `serde`, `async-executor`, and
+  `pin-project-lite` in `Cargo.lock`
+
 ### Security
 
 - Update `serde_json` to 1.0.157 to fix RUSTSEC-2026-0649,
