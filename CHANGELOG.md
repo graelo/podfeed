@@ -8,6 +8,8 @@ and this project adheres to
 
 ## [Unreleased]
 
+## [0.3.8] - 2026-12-09
+
 ### Changed
 
 - Replace yanked crate versions of `serde`, `async-executor`, and
@@ -277,7 +279,8 @@ Initial public release.
 
 - Generate RSS feeds from `info.json` files
 
-[Unreleased]: https://github.com/graelo/podfeed/compare/v0.3.7...HEAD
+[Unreleased]: https://github.com/graelo/podfeed/compare/v0.3.8...HEAD
+[0.3.8]: https://github.com/graelo/podfeed/compare/v0.3.7...v0.3.8
 [0.3.7]: https://github.com/graelo/podfeed/compare/v0.3.6...v0.3.7
 [0.3.6]: https://github.com/graelo/podfeed/compare/v0.3.5...v0.3.6
 [0.3.5]: https://github.com/graelo/podfeed/compare/v0.3.4...v0.3.5
