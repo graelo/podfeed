@@ -62,7 +62,7 @@ jobs:
       - name: Install convco
         uses: taiki-e/install-action@073e1fd0bc889c9aee68dbaaa927cde1b5653a83 # v2.90.11
         with:
-          tool: convco@0.7.0
+          tool: convco@0.7.2
 
       - name: Quality – convco check
         run: |
@@ -77,7 +77,7 @@ jobs:
       - name: Install cargo-nextest
         uses: taiki-e/install-action@073e1fd0bc889c9aee68dbaaa927cde1b5653a83 # v2.90.11
         with:
-          tool: cargo-nextest@0.9.133
+          tool: cargo-nextest@0.9.152
 
       - name: Test
         run: ./ci/test_full.sh
